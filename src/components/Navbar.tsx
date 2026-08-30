@@ -1,8 +1,7 @@
 import { useState, useEffect } from "react";
-import { Button } from "@/components/ui/button";
 import { Menu, X } from "lucide-react";
 import { Link, useLocation } from "react-router-dom";
-import logoVideo from "@/assets/logo-animation.mp4";
+import { trackContact } from "@/lib/track";
 
 const Navbar = () => {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -38,12 +37,11 @@ const Navbar = () => {
           {/* Logo */}
           <Link to="/" className="flex items-center gap-2">
             <div className="w-10 h-10 rounded-xl overflow-hidden shadow-glow-sm">
-              <video
-                src={logoVideo}
-                autoPlay
-                loop
-                muted
-                playsInline
+              <img
+                src="/android-chrome-192x192.png"
+                alt="Kodexa Tech logo"
+                width={40}
+                height={40}
                 className="w-full h-full object-cover"
               />
             </div>
@@ -69,14 +67,23 @@ const Navbar = () => {
 
           {/* CTA Button */}
           <div className="hidden md:block">
-            <Button variant="hero" size="lg">
+            <a
+              href="https://wa.me/919035521614"
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={() => trackContact("whatsapp", "navbar")}
+              className="inline-flex items-center justify-center px-6 py-3 bg-gradient-to-r from-purple-600 to-purple-500 text-white font-semibold rounded-lg hover:from-purple-700 hover:to-purple-600 transform hover:-translate-y-1 transition-all duration-300 shadow-lg hover:shadow-xl"
+            >
               Get Started
-            </Button>
+            </a>
           </div>
 
           {/* Mobile Menu Button */}
           <button
+            type="button"
             className="md:hidden text-foreground"
+            aria-label={isMobileMenuOpen ? "Close navigation menu" : "Open navigation menu"}
+            aria-expanded={isMobileMenuOpen}
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
           >
             {isMobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
@@ -100,9 +107,15 @@ const Navbar = () => {
                 {link.name}
               </Link>
             ))}
-            <Button variant="hero" size="lg" className="mt-4">
+            <a 
+              href="https://wa.me/919035521614" 
+              target="_blank" 
+              rel="noopener noreferrer" 
+              className="inline-flex items-center justify-center px-6 py-3 bg-gradient-to-r from-purple-600 to-purple-500 text-white font-semibold rounded-lg hover:from-purple-700 hover:to-purple-600 transform hover:-translate-y-1 transition-all duration-300 shadow-lg hover:shadow-xl mt-4"
+              onClick={() => setIsMobileMenuOpen(false)}
+            >
               Get Started
-            </Button>
+            </a>
           </div>
         </div>
       )}

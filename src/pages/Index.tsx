@@ -1,7 +1,7 @@
 import { Suspense, lazy } from "react";
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
-import TrustStrip from "@/components/TrustStrip";
+import GlobalAIEngineering from "@/components/GlobalAIEngineering";
 
 // Lazy load components that are below the fold
 const About = lazy(() => import("@/components/About"));
@@ -19,7 +19,7 @@ const Index = () => {
     <div className="min-h-screen bg-background overflow-x-hidden">
       <Navbar />
       <Hero />
-      <TrustStrip />
+      <GlobalAIEngineering />
       <Suspense fallback={<div className="min-h-[400px] flex items-center justify-center"><div className="animate-spin rounded-full h-8 w-8 border-b-2 border-primary"></div></div>}>
         <About />
       </Suspense>

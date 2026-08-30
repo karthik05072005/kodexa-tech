@@ -1,0 +1,39 @@
+# Kodexa Tech
+
+> Kodexa Tech is a technology company based in Bengaluru (Bangalore), Karnataka, India. We build websites, custom software, AI automation systems, and autonomous AI agents for startups and businesses across Bangalore and all of India.
+
+- **Location:** Bengaluru (Bangalore), Karnataka 560041, India
+- **Serves:** Bangalore (Bengaluru) and all of India; remote delivery worldwide
+- **Contact:** WhatsApp / Call +91 90355 21614 · karthik5kashyapks@gmail.com
+- **Website:** https://kodexatech.in
+- **Free consultation:** Yes — typical response within a few hours
+
+## What Kodexa Tech does
+
+Kodexa Tech delivers four core services. Pricing is project-based and milestone-billed; a free quote is provided after understanding requirements.
+
+- **Web Development** — Custom websites, ecommerce stores, web apps, and SaaS platforms built with React, Next.js, and Node.js. SEO-optimized, mobile-responsive, fast. Basic business websites typically start from around ₹15,000. https://kodexatech.in/services/web-development-bangalore
+- **Custom Software Development** — ERPs, CRMs, SaaS products, internal tools, and cloud-native systems built with React, Node.js, Python, and AWS. https://kodexatech.in/services/custom-software-development-bangalore
+- **AI Automation** — Automating WhatsApp replies, customer support, lead qualification, reporting, and business workflows using the official WhatsApp Business API and AI. https://kodexatech.in/services/ai-automation-bangalore
+- **AI Agents** — Autonomous AI agents for support, sales, voice calls, and multi-step workflows, trained on your business data with RAG using Claude, OpenAI GPT, and Gemini. https://kodexatech.in/services/ai-agents-bangalore
+
+## Key pages
+
+- [Home](https://kodexatech.in/)
+- [All Services](https://kodexatech.in/services)
+- [Web Development in Bangalore](https://kodexatech.in/services/web-development-bangalore)
+- [Custom Software Development in Bangalore](https://kodexatech.in/services/custom-software-development-bangalore)
+- [AI Automation in Bangalore](https://kodexatech.in/services/ai-automation-bangalore)
+- [AI Agent Development in Bangalore](https://kodexatech.in/services/ai-agents-bangalore)
+- [About](https://kodexatech.in/about)
+- [Team](https://kodexatech.in/team)
+- [Contact](https://kodexatech.in/contact)
+
+## Common questions
+
+- **What does Kodexa Tech do?** Web development, custom software, AI automation, and AI agent development for businesses in Bangalore and across India.
+- **Where is Kodexa Tech located?** Bengaluru (Bangalore), Karnataka 560041, India — serving clients across all of India.
+- **How do I contact Kodexa Tech?** WhatsApp or call +91 90355 21614, or email karthik5kashyapks@gmail.com.
+- **How much does a website cost in Bangalore?** Basic business websites typically start from around ₹15,000; final pricing is quoted after understanding requirements.
+- **Do they work with clients outside Bangalore?** Yes — Kodexa Tech serves clients across all of India and delivers remotely worldwide.
+- **What technologies do they use?** React, Next.js, Node.js, Python, FastAPI, AWS, the WhatsApp Business API, and LLMs including Claude, OpenAI GPT, and Gemini with RAG.
