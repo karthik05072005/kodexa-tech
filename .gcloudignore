@@ -1,0 +1,13 @@
+.git
+.gitignore
+node_modules
+chrome
+src
+scripts
+public
+.claude
+.env
+.env.*
+*.log
+firebase-debug.log
+.firebase
