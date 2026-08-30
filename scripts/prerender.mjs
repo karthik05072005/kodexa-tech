@@ -61,23 +61,32 @@ const findBrowser = () => {
   if (installed) return installed;
 
   // Browser downloaded by: npx @puppeteer/browsers install chrome@stable
-  const root =
-    process.env.PUPPETEER_CACHE_DIR || join(homedir(), ".cache", "puppeteer");
+  // That CLI installs into the CURRENT directory by default, and into the
+  // puppeteer cache when PUPPETEER_CACHE_DIR is set - so check both.
+  const roots = [
+    process.env.PUPPETEER_CACHE_DIR,
+    join(homedir(), ".cache", "puppeteer"),
+    process.cwd(),
+    join(__dirname, ".."),
+  ].filter(Boolean);
   const relatives = [
     "chrome-linux64/chrome",
+    "chrome-headless-shell-linux64/chrome-headless-shell",
     "chrome-win64/chrome.exe",
     "chrome-mac-x64/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing",
     "chrome-mac-arm64/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing",
   ];
-  try {
-    for (const build of readdirSync(join(root, "chrome"))) {
-      for (const rel of relatives) {
-        const p = join(root, "chrome", build, rel);
-        if (existsSync(p)) return p;
+  for (const root of roots) {
+    try {
+      for (const build of readdirSync(join(root, "chrome"))) {
+        for (const rel of relatives) {
+          const p = join(root, "chrome", build, rel);
+          if (existsSync(p)) return p;
+        }
       }
+    } catch {
+      /* this root has no download; try the next */
     }
-  } catch {
-    /* no cached download */
   }
   return null;
 };
